@@ -1,0 +1,55 @@
+# Node modules
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Environment files
+.env
+.env.*
+
+# Figma generated files (if any)
+*.figma
+
+# Misc
+*.log
+*.tgz
+
+# IDE files
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Mac system files
+.AppleDouble
+.LSOverride
+Icon?
+
+# Optional: coverage reports
+coverage/
+
+# Optional: TypeScript cache
+*.tsbuildinfo
+
+# Optional: next.js build output
+.next/
+
+# Optional: Storybook build output
+out/
+storybook-static/
+*.zip
+data/**
